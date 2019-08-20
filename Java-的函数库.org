@@ -23,7 +23,7 @@ get(int index)----------\\返回当前索引参数的对象
   int theSize = myList.size();----------\\因为mtList中有两个元素，size()会返回2
 * 查询特定元素
   boolean isIn = myList.contains(s);----\\因为mylist带有s所引用的Egg对象，所以此方法会返回true
-*查询特定元素的位置
+* 查询特定元素的位置
   int idx = myList.indexOf(b);----------\\ArrayList是零基的，所以b引用的对象是第二个对象，而indexOf()会返回1
 * 判断集合是否为空
   boolean empty = myList.isempty();-----\\因为不是空的所以isEmpty会返回false
