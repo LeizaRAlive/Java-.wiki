@@ -1,0 +1,31 @@
+如果能够找到一种数组会在删除掉某些元素时自动缩小就好了。这样就不必检查所有的元素。只要查询它是否带有寻找中的值就好。
+
+ArrayList
+它是java函数库中的另一个类。
+add(Object elem)--------\\向list中加入对象参数
+remove(int index)-------\\在索引参数中移除对象
+remove(Object elem)-----\\移除该对象
+contains(Object elem)---\\如果和对象参数匹配则返回"true"
+isEmpty()---------------\\如果list中没有元素则返回"true'
+indexOf(Object elem)----\\返回对象参数的索引-1
+size()------------------\\返回list中元素的一个数
+get(int index)----------\\返回当前索引参数的对象
+
+* 创建一个ArrayList
+  ArrayList<Egg> myList = new ArratList<Egg> ();
+* 加入元素
+  Egg s = new Egg();
+  myList.add(s);
+* 再加入元素
+  Egg b = new Egg();
+  myList.add(b);
+* 查询大小
+  int theSize = myList.size();----------\\因为mtList中有两个元素，size()会返回2
+* 查询特定元素
+  boolean isIn = myList.contains(s);----\\因为mylist带有s所引用的Egg对象，所以此方法会返回true
+*查询特定元素的位置
+  int idx = myList.indexOf(b);----------\\ArrayList是零基的，所以b引用的对象是第二个对象，而indexOf()会返回1
+* 判断集合是否为空
+  boolean empty = myList.isempty();-----\\因为不是空的所以isEmpty会返回false
+* 删除元素
+  myList.remove(s);
